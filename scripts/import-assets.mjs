@@ -27,9 +27,8 @@ const manifest = [
   [join(CODE, "VEX-SCAR-Website-1/src/assets/history/25-26.jpg"), "photos/scar-2025-26.jpg", 1600],
   [join(CODE, "VEX-SCAR-Website-1/src/assets/history/worldsbots25.jpg"), "photos/scar-worlds-2025.jpg", 1600],
 
-  // CV and résumé
+  // CV
   [join(DL, "Career/Resumes/Siddharth Paul - CV 2027 (Nov 2026 version).pdf"), "cv/Siddharth_Paul_CV.pdf"],
-  [join(DL, "Career/Resumes/general.pdf"), "cv/Siddharth_Paul_Resume.pdf"],
 ];
 
 for (const [src, dest, maxWidth] of manifest) {

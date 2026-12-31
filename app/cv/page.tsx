@@ -68,9 +68,6 @@ export default function CVPage() {
           <a href={site.cv} className="rounded-full border border-accent bg-accent-soft px-4 py-1.5 font-mono text-[0.8rem] text-accent hover:bg-accent hover:text-paper">
             Academic CV (PDF)
           </a>
-          <a href={site.resume} className="rounded-full border border-rule px-4 py-1.5 font-mono text-[0.8rem] text-muted hover:border-ink/40 hover:text-ink">
-            Industry résumé (PDF)
-          </a>
         </div>
       </header>
 

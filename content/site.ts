@@ -7,7 +7,6 @@ export const site = {
   description:
     "Siddharth Paul studies physics at Rutgers, with minors in computer science and mathematics. Research on spin defects in hexagonal boron nitride, plus software, quant, and robotics work.",
   cv: "/cv/Siddharth_Paul_CV.pdf",
-  resume: "/cv/Siddharth_Paul_Resume.pdf",
   links: {
     github: "https://github.com/sidp24",
     linkedin: "https://www.linkedin.com/in/siddharth-paul24/",

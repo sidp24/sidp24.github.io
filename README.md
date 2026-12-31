@@ -28,7 +28,7 @@ Each note is an `.mdx` file in `content/notes/` exporting `metadata` (`title`, `
 
 ### Images and PDFs
 
-`npm run assets` copies and resizes figures, photos, and the CV/résumé PDFs from their working folders (see the manifest in `scripts/import-assets.mjs`) into `public/`, and redraws `app/opengraph-image.png`. Re-run it after a figure or résumé changes, then commit the results.
+`npm run assets` copies and resizes figures, photos, and the CV PDF from their working folders (see the manifest in `scripts/import-assets.mjs`) into `public/`, and redraws `app/opengraph-image.png`. Re-run it after a figure or CV changes, then commit the results.
 
 ## Local development
 
