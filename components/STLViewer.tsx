@@ -13,7 +13,7 @@ const PARTS: Part[] = [
   {
     file: "/models/worlds-bot.stl",
     label: "Worlds robot",
-    description: "Full robot assembly we competed with at the 2025 VEX World Championship in Dallas. Every subsystem — drivetrain, intake, elevator, color sorter — is visible in the assembly. Large file; give it a moment to load.",
+    description: "Full robot assembly we competed with at the 2025 VEX World Championship in Dallas. Every subsystem — drivetrain, intake, elevator, color sorter — is visible in the assembly.",
   },
   {
     file: "/models/intake.stl",

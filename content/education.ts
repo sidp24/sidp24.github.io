@@ -2,7 +2,7 @@ export const degree = {
   school: "Rutgers University–New Brunswick",
   location: "New Brunswick, NJ",
   period: "Sept 2023 – May 2027",
-  degrees: ["B.S. Physics", "B.S. Computer Science", "Minor in Mathematics"],
+  degrees: ["B.S. Physics", "Minor in Computer Science", "Minor in Mathematics"],
 };
 
 export type CourseGroup = {

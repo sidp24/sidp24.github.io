@@ -18,7 +18,7 @@ export default function ProjectsPage() {
   return (
     <>
       <PageHeader kicker="Projects" title="Things I've built">
-        <p>Lab tools, quant and data work, software, and robotics. Physics tools link to the research write-up; everything else has public code.</p>
+        <p>Lab tools, quant and data work, software, and robotics. Physics tools link to the research write-up. Where the code or a demo is public, it&apos;s linked too.</p>
       </PageHeader>
 
       <div className="mt-10">

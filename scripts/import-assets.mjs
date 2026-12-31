@@ -28,7 +28,7 @@ const manifest = [
   [join(CODE, "VEX-SCAR-Website-1/src/assets/history/worldsbots25.jpg"), "photos/scar-worlds-2025.jpg", 1600],
 
   // CV and résumé
-  [join(DL, "Career/Resumes/siddharthpaulresumephysics-academic.pdf"), "cv/Siddharth_Paul_CV.pdf"],
+  [join(DL, "Career/Resumes/Siddharth Paul - CV 2027 (Nov 2026 version).pdf"), "cv/Siddharth_Paul_CV.pdf"],
   [join(DL, "Career/Resumes/general.pdf"), "cv/Siddharth_Paul_Resume.pdf"],
 ];
 

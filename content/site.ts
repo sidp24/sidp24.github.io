@@ -5,7 +5,7 @@ export const site = {
   email: "siddharth.paul@rutgers.edu",
   disciplines: ["Physics", "Computer Science", "Mathematics"],
   description:
-    "Siddharth Paul studies physics, computer science, and mathematics at Rutgers. Research on spin defects in hexagonal boron nitride, plus software, quant, and robotics work.",
+    "Siddharth Paul studies physics at Rutgers, with minors in computer science and mathematics. Research on spin defects in hexagonal boron nitride, plus software, quant, and robotics work.",
   cv: "/cv/Siddharth_Paul_CV.pdf",
   resume: "/cv/Siddharth_Paul_Resume.pdf",
   links: {

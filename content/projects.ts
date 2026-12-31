@@ -106,7 +106,7 @@ export const projects: Project[] = [
       "NBA analytics over 1.09M shot locations and 87.5k five-man lineups across five seasons: shot-quality metrics, PCA player embeddings clustered into roles, and a gradient-boosted lineup model (R² = 0.71).",
     areas: ["Data & Quant"],
     tech: ["Python", "Flask", "scikit-learn", "SQLite"],
-    links: { live: "https://courtlab.onrender.com/", repo: gh("Courtlab") },
+    links: { live: "https://courtlab.onrender.com/" },
   },
   {
     slug: "hacktheknight",
@@ -117,7 +117,7 @@ export const projects: Project[] = [
       "A three-person entry in a trading-bot competition on a simulated exchange. My bots: an Avellaneda–Stoikov fair-pricing market maker, plus mean-reversion, arbitrage, signal-driven, and prediction-market strategies. The backtester was shared work.",
     areas: ["Data & Quant", "Hackathons"],
     tech: ["Python"],
-    links: { repo: gh("Team1HackTheKnight") },
+    links: {},
   },
 
   // Software
@@ -142,7 +142,7 @@ export const projects: Project[] = [
       "A mental-health chatbot for adolescents, serving 6,000+ monthly users across five schools. I co-founded it, trained the TensorFlow model, and built the React front end. Most of the work went into making responses useful rather than merely on-topic.",
     areas: ["Software"],
     tech: ["TensorFlow", "Python", "React", "FastAPI", "AWS"],
-    links: { live: "https://myndful.vercel.app/", repo: gh("myndful") },
+    links: { live: "https://myndful.vercel.app/" },
   },
   {
     slug: "txn-ledger",
@@ -162,7 +162,7 @@ export const projects: Project[] = [
       "Connects Claude to the Onshape CAD API so a model can read documents, parts, and assemblies. The goal is generating VEX parts from a plain-language description.",
     areas: ["Software", "Robotics"],
     tech: ["Python", "MCP", "Onshape API", "Docker"],
-    links: { repo: gh("OnshapeMCP") },
+    links: {},
   },
   {
     slug: "fuel",
@@ -172,7 +172,7 @@ export const projects: Project[] = [
       "A camera-first calorie tracker that installs to a phone as a PWA. Reads nutrition labels on-device, searches 7,277 foods offline, and syncs through Supabase.",
     areas: ["Software"],
     tech: ["TypeScript", "React", "Vite", "Supabase"],
-    links: { repo: gh("CalorieTracker") },
+    links: {},
   },
 
   // Robotics
@@ -184,7 +184,7 @@ export const projects: Project[] = [
       "SCAR's VEX U framework: typed units and geometry, a sensor layer, localization, a command scheduler, and a drivetrain API on top of EZ-Template. 84 tests pass on a PC; it hasn't driven a robot yet.",
     areas: ["Robotics"],
     tech: ["C++17", "PROS"],
-    links: { repo: gh("SCARLibrary") },
+    links: {},
   },
   {
     slug: "scar-pm",
@@ -194,7 +194,7 @@ export const projects: Project[] = [
       "Task tracking that lives where the team already talks: a Discord bot for /task commands and reminders, and a Next.js board, both on one Postgres database.",
     areas: ["Robotics", "Software"],
     tech: ["Python", "discord.py", "Next.js", "PostgreSQL"],
-    links: { repo: gh("PM") },
+    links: {},
   },
   {
     slug: "scar-xdrive",
@@ -204,7 +204,7 @@ export const projects: Project[] = [
       "Driver control for SCAR's X-drive robot: holonomic mixing of forward, strafe, and turn inputs across four motor groups, with deadbands and power normalization so diagonal moves don't saturate.",
     areas: ["Robotics"],
     tech: ["C++", "PROS"],
-    links: { repo: "https://github.com/SCAR-Robotics/X-drive" },
+    links: {},
   },
 
   // Hackathons

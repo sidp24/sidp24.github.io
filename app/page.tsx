@@ -24,7 +24,7 @@ export default async function Home() {
             <p className="mt-3 text-[1.35rem] text-muted italic">Physics, computer science, and mathematics.</p>
             <div className="mt-6 max-w-[38rem] space-y-4 text-[1.15rem] leading-relaxed text-pretty">
               <p>
-                I study physics and computer science at Rutgers, with a minor in math. In the Q-Sim Lab I work on spin defects in
+                I study physics at Rutgers, with minors in computer science and math. In the Q-Sim Lab I work on spin defects in
                 hexagonal boron nitride, and I write the analysis pipelines, simulations, and bench tools I use for that work. I
                 also run SCAR, Rutgers&apos; VEX U robotics team.
               </p>
@@ -50,7 +50,7 @@ export default async function Home() {
         {[
           ["Research", <>VB⁻ spin defects in hBN, {researchPosition.lab} ({researchPosition.advisor})</>],
           ["Robotics", <>President, SCAR Robotics (VEX U). Worlds Top 20 in 2026</>],
-          ["Studies", <>Senior year: B.S. Physics, B.S. Computer Science, Math minor</>],
+          ["Studies", <>Senior year: B.S. Physics, with minors in Computer Science and Mathematics</>],
         ].map(([label, body]) => (
           <div key={label as string} className="bg-paper p-5">
             <dt className="kicker text-accent">{label}</dt>

@@ -5,7 +5,7 @@ import { coursework, degree, skills } from "@/content/education";
 
 export const metadata: Metadata = {
   title: "Education",
-  description: "B.S. Physics and B.S. Computer Science with a minor in Mathematics at Rutgers University–New Brunswick, Class of 2027.",
+  description: "B.S. Physics with minors in Computer Science and Mathematics at Rutgers University–New Brunswick, Class of 2027.",
   alternates: { canonical: "/education/" },
 };
 
@@ -13,7 +13,7 @@ export default function EducationPage() {
   return (
     <>
       <PageHeader kicker="Education" title={degree.school}>
-        <p>Two bachelor&apos;s degrees, physics and computer science, with a minor in mathematics. Class of 2027.</p>
+        <p>A bachelor&apos;s degree in physics, with minors in computer science and mathematics. Class of 2027.</p>
       </PageHeader>
 
       <Section id="degree" n={1} title="Degree">

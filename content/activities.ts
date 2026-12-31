@@ -46,7 +46,6 @@ export const hackathons: Entry[] = [
     org: "HackTheKnight",
     year: "2026",
     description: "Market-making, mean-reversion, and prediction-market bots on a simulated exchange.",
-    link: "https://github.com/sidp24/Team1HackTheKnight",
   },
   {
     title: "Winning teams",

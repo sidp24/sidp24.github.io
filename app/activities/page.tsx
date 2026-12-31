@@ -63,8 +63,8 @@ export default function ActivitiesPage() {
             {
               src: "/photos/scar-field-action.jpg",
               alt: "Two SCAR robots competing on a VEX field with balls in play",
-              width: 2048,
-              height: 1360,
+              width: 1600,
+              height: 1063,
               caption: "Head-to-head on the field.",
             },
             {
